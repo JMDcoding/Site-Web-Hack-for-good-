@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CitéSolidaire - Témoignages</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <script src="js/script.js"></script>
+    <header>
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+        <div class="logo-container">
+            <img src="images/logo.png" alt="Logo CitéSolidaire" class="logo">
+            <button class="menu-toggle" aria-label="Menu">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html"><i class="fas fa-home"></i> Accueil</a></li>
+                <li><a href="benevoles.html"><i class="fas fa-hands-helping"></i> Bénévoles</a></li>
+                <li><a href="dons.html"><i class="fas fa-donate"></i> Dons</a></li>
+                <li><a href="temoignages.html"><i class="fas fa-comments"></i> Témoignages</a></li>
+                <li><a href="evenements.html"><i class="fas fa-calendar-alt"></i> Événements</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h1>Ils témoignent</h1>
+            <p>Découvrez les expériences de nos bénéficiaires et bénévoles</p>
+        </section>
+
+        <section class="testimonials">
+            <h2>Témoignages des bénéficiaires</h2>
+            <div class="testimonial-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p>"Grâce à CitéSolidaire, j'ai pu trouver un logement après des mois dans la rue. Les bénévoles m'ont accompagné dans toutes mes démarches avec une patience infinie."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <p>- Jean, 42 ans</p>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p>"Les maraudes m'ont sauvé la vie cet hiver. Non seulement pour les repas chauds, mais aussi pour le réconfort humain. On se sent moins seul."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <p>- Sophie, 35 ans</p>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p>"Les ateliers numériques m'ont permis d'apprendre à utiliser un ordinateur. Aujourd'hui, je peux faire mes démarches en ligne et même postuler à des emplois."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <p>- Ali, 28 ans</p>
+                    </div>
+                </div>
+            </div>
+
+            <h2>Témoignages des bénévoles</h2>
+            <div class="testimonial-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p>"Je donne quelques heures par semaine et je reçois tellement en retour en termes de rencontres et de sens donné à mon engagement."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <p>- Thomas, bénévole depuis 3 ans</p>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p>"Voir le sourire des personnes quand on leur apporte un repas chaud ou simplement qu'on prend le temps de discuter, ça n'a pas de prix."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <p>- Léa, bénévole maraudes</p>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p>"J'ai rejoint l'association après avoir été bénéficiaire moi-même. Aujourd'hui, je veux rendre ce qu'on m'a donné."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <p>- Karim, bénévole et ancien bénéficiaire</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="share-story">
+            <h2>Partagez votre expérience</h2>
+            <p>Vous avez été bénéficiaire ou bénévole et souhaitez témoigner ?</p>
+            <form id="story-form">
+                <div class="form-group">
+                    <label for="story-name">Nom (facultatif)</label>
+                    <input type="text" id="story-name" name="story-name">
+                </div>
+                <div class="form-group">
+                    <label for="story-role">Vous êtes</label>
+                    <select id="story-role" name="story-role">
+                        <option value="beneficiary">Bénéficiaire</option>
+                        <option value="volunteer">Bénévole</option>
+                        <option value="both">Les deux</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="story-text">Votre témoignage</label>
+                    <textarea id="story-text" name="story-text" rows="6" required></textarea>
+                </div>
+                <div class="form-group checkbox">
+                    <input type="checkbox" id="story-consent" name="story-consent" required>
+                    <label for="story-consent">J'autorise CitéSolidaire à publier ce témoignage (anonymement si souhaité)</label>
+                </div>
+                <button type="submit" class="btn-submit">Envoyer mon témoignage</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Contact</h3>
+                <p>contact@citesolidaire-rennes.fr</p>
+                <p>02 99 12 34 56</p>
+                <p>12 Rue de la Solidarité, 35000 Rennes</p>
+            </div>
+            <div class="footer-section">
+                <h3>Réseaux sociaux</h3>
+                <div class="social-icons">
+                    <a href="#"><img src="images/facebook.jpg" alt="Facebook"></a>
+                    <a href="#"><img src="images/twitter.jpg" alt="Twitter"></a>
+                    <a href="#"><img src="images/instagram.png" alt="Instagram"></a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h3>Newsletter</h3>
+                <form>
+                    <input type="email" placeholder="Votre email">
+                    <button type="submit">S'abonner</button>
+                </form>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2023 CitéSolidaire Rennes - Tous droits réservés</p>
+        </div>
+    </footer>
+</body>
+</html>

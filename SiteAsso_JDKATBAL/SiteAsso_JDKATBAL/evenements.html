@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CitéSolidaire - Événements</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="logo-container">
+            <img src="images/logo.png" alt="Logo CitéSolidaire" class="logo">
+            <button class="menu-toggle" aria-label="Menu">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html"><i class="fas fa-home"></i> Accueil</a></li>
+                <li><a href="benevoles.html"><i class="fas fa-hands-helping"></i> Bénévoles</a></li>
+                <li><a href="dons.html"><i class="fas fa-donate"></i> Dons</a></li>
+                <li><a href="temoignages.html"><i class="fas fa-comments"></i> Témoignages</a></li>
+                <li><a href="evenements.html" class="active"><i class="fas fa-calendar-alt"></i> Événements</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h1>Nos prochains événements</h1>
+            <p>Rejoignez-nous pour nos actions solidaires</p>
+        </section>
+
+        <section class="events">
+            <div class="event-filters">
+                <button class="filter-btn active" data-filter="all"><i class="fas fa-star"></i> Tous</button>
+                <button class="filter-btn" data-filter="maraude"><i class="fas fa-utensils"></i> Maraudes</button>
+                <button class="filter-btn" data-filter="collecte"><i class="fas fa-shopping-basket"></i> Collectes</button>
+                <button class="filter-btn" data-filter="reunion"><i class="fas fa-users"></i> Réunions</button>
+                <button class="filter-btn" data-filter="autre"><i class="fas fa-ellipsis-h"></i> Autres</button>
+            </div>
+
+            <div class="event-list">
+                <!-- Événement 1 -->
+                <div class="event-card" data-category="maraude">
+                    <div class="event-date">
+                        <span class="day">15</span>
+                        <span class="month">Juin</span>
+                    </div>
+                    <div class="event-details">
+                        <h3>Maraude du soir</h3>
+                        <p class="event-time"><i class="far fa-clock"></i> 18h30 - 21h30</p>
+                        <p class="event-location"><i class="fas fa-map-marker-alt"></i> Départ : Local CitéSolidaire</p>
+                        <p>Distribution de repas chauds et kits d'hygiène dans le centre-ville de Rennes. 5 bénévoles supplémentaires recherchés.</p>
+                        <div class="event-gallery">
+                            <img src="images/maraude.jpg" alt="Maraude solidaire">
+                            <img src="images/marsolidaire.jpg" alt="Distribution de repas">
+                        </div>
+                        <a href="#" class="event-btn"><i class="fas fa-user-plus"></i> Je participe</a>
+                    </div>
+                </div>
+
+                <!-- Événement 2 -->
+                <div class="event-card" data-category="collecte">
+                    <div class="event-date">
+                        <span class="day">20</span>
+                        <span class="month">Juin</span>
+                    </div>
+                    <div class="event-details">
+                        <h3>Collecte alimentaire</h3>
+                        <p class="event-time"><i class="far fa-clock"></i> 10h00 - 18h00</p>
+                        <p class="event-location"><i class="fas fa-map-marker-alt"></i> Supermarché Leclerc Cleunay</p>
+                        <p>Collecte de denrées non périssables pour notre épicerie solidaire. Nous avons particulièrement besoin de produits pour bébés.</p>
+                        <div class="event-gallery">
+                            <img src="images/collectalim.jpg" alt="Collecte alimentaire">
+                            <img src="images/collectevetement.png" alt="Dons alimentaires">
+                        </div>
+                        <a href="#" class="event-btn"><i class="fas fa-user-plus"></i> Je participe</a>
+                    </div>
+                </div>
+
+                <!-- Ajoutez d'autres événements de la même manière -->
+            </div>
+        </section>
+
+        <section class="gallery-section">
+            <h2>Galerie photo de nos actions</h2>
+            <div class="photo-gallery">
+                <div class="gallery-item">
+                    <img src="images/collectalim.jpg" alt="Action solidaire">
+                    <div class="gallery-caption">Maraude hivernale 2023</div>
+                </div>
+                <div class="gallery-item">
+                    <img src="images/ateliercuisinne.jpg" alt="Atelier cuisine">
+                    <div class="gallery-caption">Atelier cuisine partagée</div>
+                </div>
+                <div class="gallery-item">
+                    <img src="images/distributionrepas.jpg" alt="Distribution">
+                    <div class="gallery-caption">Distribution de kits hygiène</div>
+                </div>
+                <div class="gallery-item">
+                    <img src="images/collectevetement.png" alt="Collecte">
+                    <div class="gallery-caption">Collecte de vêtements</div>
+                </div>
+                <div class="gallery-item">
+                    <img src="images/reunionbenevole.png" alt="Réunion">
+                    <div class="gallery-caption">Réunion des bénévoles</div>
+                </div>
+                <div class="gallery-item">
+                    <img src="images/donsalimentaire.jpg" alt="Événement">
+                    <div class="gallery-caption">Fête de la solidarité</div>
+                </div>
+            </div>
+        </section>
+
+        <section class="calendar-section">
+            <h2>Calendrier des événements</h2>
+            <div class="calendar-container">
+                <div id="calendar"></div>
+                <p>Consultez notre calendrier complet pour ne rien manquer de nos actions.</p>
+                <a href="#" class="calendar-btn"><i class="fas fa-download"></i> Télécharger le calendrier</a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3><i class="fas fa-envelope"></i> Contact</h3>
+                <p><i class="fas fa-at"></i> contact@citesolidaire-rennes.fr</p>
+                <p><i class="fas fa-phone"></i> 02 99 12 34 56</p>
+                <p><i class="fas fa-map-marker-alt"></i> 12 Rue de la Solidarité, 35000 Rennes</p>
+            </div>
+            <div class="footer-section">
+                <h3><i class="fas fa-share-alt"></i> Réseaux sociaux</h3>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h3><i class="fas fa-newspaper"></i> Newsletter</h3>
+                <form>
+                    <input type="email" placeholder="Votre email">
+                    <button type="submit"><i class="fas fa-paper-plane"></i> S'abonner</button>
+                </form>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2023 CitéSolidaire Rennes - Tous droits réservés</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
